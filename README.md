@@ -1,7 +1,30 @@
 # amazon
 
-Shared root namespace for Amazon's documents. It declares `Amazon` and nothing else; a package named `amazon-x` extends it with `Amazon.X`.
+Shared root namespace for Amazon's documents.
 
-## Laws
+Class: standard.
 
-- `Amazon` is an uninhabited namespace. A package named `amazon-x` declares `Amazon.X` beneath it and depends on this package.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/amazon", branch: "main")`
+- `.product(name: "Amazon", package: "amazon")`
+
+## Products
+
+- `Amazon` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Amazon
+
+- `Amazon` (enum)
